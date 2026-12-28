@@ -1,0 +1,5 @@
+numpy
+scipy
+scikit-learn
+imageio-ffmpeg
+sounddevice   # only for collect.py and predict.py --live
