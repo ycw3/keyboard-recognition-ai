@@ -1,0 +1,14 @@
+# Recordings and trained models stay private: typing sounds can reveal what was typed.
+data/
+*.pkl
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.webm
+
+Keystroke-Datasets/
+__pycache__/
+.venv/
+venv/
